@@ -1,0 +1,42 @@
+{
+  "name": "inferbench-prompt-set-v1",
+  "description": "Fixed prompts for reproducible inference benchmarking. Mix of short, medium, and long prompts to surface different cost regimes (prefill vs decode).",
+  "prompts": [
+    {
+      "id": "short-1",
+      "label": "Short factual",
+      "tokens_target": 32,
+      "messages": [
+        {"role": "system", "content": "You are a concise assistant."},
+        {"role": "user", "content": "What is the capital of France?"}
+      ]
+    },
+    {
+      "id": "short-2",
+      "label": "Short reasoning",
+      "tokens_target": 128,
+      "messages": [
+        {"role": "system", "content": "You are a concise assistant."},
+        {"role": "user", "content": "If a train leaves at 9am traveling 60mph and another at 10am traveling 80mph in the same direction, when does the second catch up?"}
+      ]
+    },
+    {
+      "id": "medium-1",
+      "label": "Medium generation",
+      "tokens_target": 256,
+      "messages": [
+        {"role": "system", "content": "You write clear, well-structured explanations."},
+        {"role": "user", "content": "Explain the difference between PagedAttention and continuous batching in LLM serving. Use 3-4 sentences."}
+      ]
+    },
+    {
+      "id": "long-1",
+      "label": "Long generation",
+      "tokens_target": 512,
+      "messages": [
+        {"role": "system", "content": "You are a thoughtful technical writer."},
+        {"role": "user", "content": "Write a 300-word essay on why quantization matters for deploying LLMs in production. Cover model size, latency, and quality tradeoffs."}
+      ]
+    }
+  ]
+}

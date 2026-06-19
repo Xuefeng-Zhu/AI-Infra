@@ -1,0 +1,13 @@
+# venv / deps
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# downloaded model weights
+models/
+
+# generated outputs
+results/
+site/
