@@ -1,0 +1,14 @@
+# venv / deps
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated
+results/
+site/
+
+# Run logs / pid files
+*.log
+*.pid
